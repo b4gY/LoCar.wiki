@@ -1,11 +1,12 @@
--- Confirmation de suppression
--- Gestion du compte utilisateur 
--- Administration
--- Signalement d'une annonce
--- Plusieurs images par annonce
--- Mise en page : détails d'une annonce, création et modification (A améliorer)
--- Statut de l'annonce
--- Création BDD
--- Adaptation des fonctions
--- Optimisation globale
--- Transfert des données JSON -> BDD
+- Confirmation de suppression
+- Gestion du compte utilisateur 
+- Administration
+- Signalement d'une annonce
+- Plusieurs images par annonce
+- Mise en page : détails d'une annonce, création et modification (A améliorer)
+- Statut de l'annonce
+- Création BDD
+- Adaptation des fonctions
+- Optimisation globale
+- Transfert des données JSON -> BDD
+- Modifier l'image d'une annonce
